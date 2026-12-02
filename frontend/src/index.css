@@ -1,1 +1,20 @@
 @import "tailwindcss";
+
+@theme {
+  --color-latar: #fff0f5;
+  --color-tinta: #4a0d2c;
+  --color-tinta-lembut: #7a3a58;
+  --color-utama: #c2185b;
+  --color-pemain-b: #ff8fba;
+  --color-keping: #e0346f;
+  --color-garis: #f2b8cf;
+  --font-judul: "Bricolage Grotesque", sans-serif;
+  --font-isi: Figtree, sans-serif;
+}
+
+body {
+  margin: 0;
+  background: var(--color-latar);
+  color: var(--color-tinta);
+  font-family: var(--font-isi);
+}
